@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-paper text-ink-900 font-body antialiased;
+  }
+
+  html.dark body {
+    @apply bg-ink-900 text-paper;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-volt/40 text-ink-900;
+  }
+
+  :focus-visible {
+    outline: 2px solid #16a34a;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .container-nx {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .glass {
+    @apply bg-white/70 dark:bg-ink-800/60 backdrop-blur-xl border border-white/40 dark:border-white/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-leaf px-6 py-3 text-sm font-semibold text-white shadow-panel transition-all duration-300 hover:bg-forest hover:shadow-panel-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-forest/15 bg-white/80 dark:bg-white/5 dark:border-white/15 px-6 py-3 text-sm font-semibold text-forest dark:text-leaf-400 transition-all duration-300 hover:border-forest hover:-translate-y-0.5;
+  }
+
+  .btn-volt {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-volt px-6 py-3 text-sm font-semibold text-ink-900 shadow-panel transition-all duration-300 hover:bg-volt-300 hover:-translate-y-0.5;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-leaf/25 bg-leaf/10 px-4 py-1.5 text-xs font-mono font-medium uppercase tracking-[0.18em] text-forest dark:text-leaf-400;
+  }
+
+  .card-surface {
+    @apply rounded-4xl border border-forest/10 bg-white/80 dark:bg-ink-800/70 dark:border-white/10 shadow-panel backdrop-blur-sm;
+  }
+
+  .meter {
+    @apply font-mono tabular-nums;
+  }
+}
+
+@layer utilities {
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
