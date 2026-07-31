@@ -8,9 +8,9 @@ export const siteConfig = {
     "Nachwal Solar Agency is Mandi district's trusted solar EPC partner, delivering PM Surya Ghar Yojana installations, rooftop solar, and net-metering solutions across Joginder Nagar and Himachal Pradesh since 2012.",
   url: "https://www.nachwalsolar.in",
   ogImage: "/og/nachwal-solar-og.jpg",
-  phone: "+91 98050 00000",
-  phoneRaw: "919805000000",
-  whatsapp: "919805000000",
+  phone: "+91 9817480640",
+  phoneRaw: "919817480640",
+  whatsapp: "919817480640",
   email: "info@nachwalsolar.in",
   address: {
     line1: "Sarkaghat Road, Near Railway Station",
