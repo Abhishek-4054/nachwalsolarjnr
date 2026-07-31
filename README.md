@@ -264,4 +264,5 @@ No database, no environment variables, and no paid add-ons are required at any p
 
 Placeholder photography is sourced from Unsplash (free-to-use license) purely so the site is visually complete out of the box. Replace with your own installation photography before public launch for authenticity and to avoid ongoing dependency on a third-party image host.
 #   N a c h w a l _ s o l a r  
+ #   N a c h w a l _ s o l a r  
  
