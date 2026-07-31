@@ -11,7 +11,7 @@ export const siteConfig = {
   phone: "+91 9817480640",
   phoneRaw: "919817480640",
   whatsapp: "919817480640",
-  email: "info@nachwalsolar.in",
+  email: "nachwalsolar@gmail.com",
   address: {
     line1: "Sarkaghat Road, Near Railway Station",
     locality: "Joginder Nagar",
